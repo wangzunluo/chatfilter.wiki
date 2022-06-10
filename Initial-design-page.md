@@ -1,6 +1,6 @@
 The purpose of this page is to brainstorm and list out desired application functionality.
 
-The server admin should be able to interface with the application using messages.
+- The server admin should be able to interface with the application using messages.
 It should behave similarly to a command line interface.
 The bot should have a toggle feature for on and off.
 There should be some users that have rights and some users who do not have rights.
