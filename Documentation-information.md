@@ -1,0 +1,1 @@
+I will be following some guides found here. https://discord.com/developers/docs/intro
